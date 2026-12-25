@@ -1,87 +1,74 @@
-# ANWAR JABBO
 
-**Software Engineering Student · Full-Stack Developer · Security-Minded Engineer**
+<p align="center">
+  <img src="./assets/profile-header.png" width="100%" alt="Anuwar Abdujebar — Software Engineering and Application Security" />
+</p>
 
-Jimma, Ethiopia
+<h1 align="center">Anuwar Abdujebar</h1>
 
-I turn ideas into practical software.
+<p align="center">
+  <strong>Software Engineering Student · Full-Stack Development · Application Security</strong>
+</p>
 
-I'm a Software Engineering student interested in building useful, maintainable, and secure web applications. I enjoy understanding how software works beneath the surface, from application architecture and data persistence to authentication and security.
+<p align="center">
+  <em>From ideas to software, from software to security.</em>
+</p>
 
-I develop through hands-on projects, continuous learning, and practical experimentation. My goal is to become an engineer who builds software that is not only functional, but reliable and secure.
-
-**Current direction:** Full-stack development · Software architecture · Application security
+<p align="center">
+  <a href="https://anuwarabdujebar.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/anuwarabdujebar/">LinkedIn</a> ·
+  <a href="https://www.youtube.com/@Waareetube">YouTube</a>
+</p>
 
 ---
 
-## 01 / SELECTED WORK
+## 01 / About Me
+
+I'm a Software Engineering student at **Jimma Institute of Technology**, interested in building useful software products and understanding how to make them secure, reliable, and maintainable.
+
+I enjoy turning ideas into working applications, exploring backend systems, and improving my engineering skills through practical projects.
+
+- **Currently building:** FacheeBook, a student-focused learning platform.
+- **Exploring:** Backend architecture, REST API design, and application security.
+- **Interested in:** Secure coding, authentication, and maintainable software.
+- **Learning:** OWASP Top 10, secure API development, and software testing.
+
+## 02 / Technology
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,tailwind,nodejs,express,postgres,supabase,git,github,linux,vscode&perline=8" alt="Technology stack" />
+</p>
+
+## 03 / Selected Work
 
 ### FacheeBook
-**Student Learning & Academic Support Platform**
 
-A student-centered platform designed to support academic organization, independent learning, and access to study resources.
+A learning-focused rebuild of a student study-support platform, with an emphasis on practical learning, sound architecture, and reliable persistence.
 
-Currently exploring a complete rebuild with a focus on modular architecture, account-based data isolation, and reliable local persistence.
+**Technologies:** TypeScript · React · Supabase
 
-**Technologies:** TypeScript · React · Supabase · PostgreSQL · IndexedDB · Express
+[Explore the repository](https://github.com/Waaree-An/taffi-taf)
 
-[Explore FacheeBook →](https://github.com/Waaree-An/facheebook)
+### Personal Portfolio
 
-### Fachee United Hub
-**Community-Oriented Web Platform**
+My personal space to introduce myself, share my work, and document my engineering direction.
 
-A web development project focused on building a community-oriented digital experience.
+[Visit my portfolio](https://anuwarabdujebar.vercel.app/)
 
-**Technologies:** TypeScript · React
+## 04 / Engineering Interests
 
-[Explore Repository →](https://github.com/Waaree-An/fachee-united)
+- Full-stack application development
+- Backend systems and REST API design
+- Authentication and authorization
+- Secure coding and web application security
+- Software architecture and maintainability
+- Testing and engineering best practices
 
----
+## 05 / Currently Learning
 
-## 02 / TECHNICAL TOOLKIT
-
-| Area | Technologies |
-|---|---|
-| Languages | JavaScript, TypeScript, HTML5, CSS3 |
-| Frontend | React |
-| Backend | Node.js, Express |
-| Database | PostgreSQL, Supabase |
-| Local Persistence | IndexedDB |
-| Development Tools | Git, GitHub, VS Code |
-| Build Tools | Vite, npm |
+Application security · OWASP Top 10 · Secure API development · Software design and testing
 
 ---
 
-## 03 / ENGINEERING & SECURITY
-
-I believe security should be considered throughout the software development lifecycle.
-
-My current areas of interest include:
-
-- **Authentication & Authorization** — Understanding secure authentication flows, session management, and access control.
-- **Web Application Security** — Studying OWASP Top 10 and common application vulnerabilities.
-- **Input Validation** — Learning to prevent injection attacks and cross-site scripting.
-- **Secure Configuration** — Protecting credentials and managing environment variables.
-- **Software Architecture** — Building maintainable applications through separation of concerns and clear system boundaries.
-
----
-
-## 04 / CURRENT LEARNING
-
-- Advancing my React and TypeScript knowledge.
-- Improving backend development with Node.js and Express.
-- Practicing Linux, networking, and Git.
-- Exploring practical cybersecurity and web application security.
-- Building real-world software through independent projects.
-
----
-
-## 05 / CONNECT
-
-[LinkedIn](https://www.linkedin.com/in/anuwarabdujebar/) · [YouTube](https://www.youtube.com/@Waareetube)
-
----
-
-**FROM IDEAS TO SOFTWARE, FROM SOFTWARE TO SECURITY.**
-
-<sub>Building with purpose. Learning through practice. Engineering with responsibility.</sub>
+<p align="center">
+  <strong>Building with purpose. Learning through practice. Engineering with security in mind.</strong>
+</p>
