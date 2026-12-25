@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./asset/profile-header.jpg" width="100%" alt="Anuwar Abdujebar — Software Engineering and Application Security" />
+  <img src="./asset/profile-header.jpg" width="90%" alt="Anuwar Abdujebar — Software Engineering and Application Security" />
 </p>
 
 <h1 align="center">Anuwar Abdujebar</h1>
