@@ -45,11 +45,13 @@ My personal space to introduce myself, share my work, and document my engineerin
 
 [Visit my portfolio](https://anuwarabdujebar.vercel.app/)
 
-## 03 / Technology
+## 03 / Skills & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,tailwind,nodejs,express,postgres,supabase,git,github,linux,vscode&perline=8" alt="Technology stack" />
-</p>
+- **Languages:** TypeScript · JavaScript · Python · Java · C++ · HTML · CSS
+- **Frontend:** React · Vite · Tailwind CSS
+- **Backend & APIs:** Node.js · Express · REST API development
+- **Data:** PostgreSQL · Supabase
+- **Tools:** Linux · Git · GitHub · VS Code
 
 ## 04 / Current Focus
 
