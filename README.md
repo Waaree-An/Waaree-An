@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/210163435?v=4" width="180" alt="Anuwar Abdujebar profile picture" />
+  <img src="./asset/profile-header.png" width="100%" alt="Anuwar Abdujebar — Software Engineering and Application Security" />
 </p>
 
 <h1 align="center">Anuwar Abdujebar</h1>
