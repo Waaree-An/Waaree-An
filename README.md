@@ -23,26 +23,17 @@
 
 ## 01 / About Me
 
-I'm a Software Engineering student at **Jimma Institute of Technology**, interested in building useful software products and understanding how to make them secure, reliable, and maintainable.
+I'm a Software Engineering student at **Jimma Institute of Technology**, focused on building useful software and learning how to make it secure, reliable, and maintainable.
 
-I enjoy turning ideas into working applications, exploring backend systems, and improving my engineering skills through practical projects.
+I'm especially interested in full-stack development, backend systems, and application security. I learn by building practical projects and exploring the engineering decisions behind them.
 
-- **Currently building:** FacheeBook, a student-focused learning platform.
-- **Exploring:** Backend architecture, REST API design, and application security.
-- **Interested in:** Secure coding, authentication, and maintainable software.
-- **Learning:** OWASP Top 10, secure API development, and software testing.
+**Currently building:** FacheeBook, a student-focused learning platform.
 
-## 02 / Technology
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,tailwind,nodejs,express,postgres,supabase,git,github,linux,vscode&perline=8" alt="Technology stack" />
-</p>
-
-## 03 / Selected Work
+## 02 / Selected Work
 
 ### FacheeBook
 
-A learning-focused rebuild of a student study-support platform, with an emphasis on practical learning, sound architecture, and reliable persistence.
+A student-focused learning platform built with an emphasis on practical learning and reliable persistence.
 
 **Technologies:** TypeScript · React · Supabase
 
@@ -54,18 +45,18 @@ My personal space to introduce myself, share my work, and document my engineerin
 
 [Visit my portfolio](https://anuwarabdujebar.vercel.app/)
 
-## 04 / Engineering Interests
+## 03 / Technology
 
-- Full-stack application development
-- Backend systems and REST API design
-- Authentication and authorization
-- Secure coding and web application security
-- Software architecture and maintainability
-- Testing and engineering best practices
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,tailwind,nodejs,express,postgres,supabase,git,github,linux,vscode&perline=8" alt="Technology stack" />
+</p>
 
-## 05 / Currently Learning
+## 04 / Current Focus
 
-Application security · OWASP Top 10 · Secure API development · Software design and testing
+- Backend architecture and REST API design
+- Authentication, authorization, and secure coding
+- Application security, including the OWASP Top 10
+- Software testing and maintainable design
 
 ---
 
