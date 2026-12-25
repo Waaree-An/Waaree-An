@@ -1,27 +1,44 @@
-# Hi, I'm Anwar 👋
+# Anwar Jabbo
 
-Software Engineering student in Jimma, Ethiopia, turning ideas into things people can use.
-I build full-stack web apps and care about writing them securely.
+**Software Engineering student | Full-stack web development | Secure coding**
+Jimma, Ethiopia
 
-## 🚀 What I'm working on
-- **[fachee-united](https://github.com/Waaree-An/fachee-united)**: Fachee United Hub, a community platform (TypeScript)
-- **[facheebook](https://github.com/Waaree-An/facheebook)**: (add one line on what it does) (TypeScript)
+I build full-stack web applications with a focus on clean code and security from
+the start. I'm currently looking for internship and junior opportunities where I
+can contribute to real products and keep learning from experienced engineers.
 
-## 🛠️ Tech stack
-| Area | Tools |
-| --- | --- |
-| Frontend | React, HTML5, CSS3, JavaScript, TypeScript |
-| Backend | Node.js (add your framework, e.g. Express) |
-| Database | (add the one you actually use) |
-| Tools | Git, GitHub, Linux/WSL2 |
+---
 
-## 🔐 Security focus
-I'm learning secure coding through the OWASP Top 10: authentication (JWT),
-input validation, and safe handling of secrets. See how I apply this in
-[project name](link).
+## Featured Projects
 
-## 📊 GitHub stats
-![Anwar's stats](https://github-readme-stats.vercel.app/api?username=Waaree-An&show_icons=true&theme=dark)
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Fachee United Hub](https://github.com/Waaree-An/fachee-united) | Community platform: (add 1 line on its main features) | TypeScript, React |
+| [Facheebook](https://github.com/Waaree-An/facheebook) | (add 1 line on what it does) | TypeScript |
 
-## 📬 Contact
-[LinkedIn](https://www.linkedin.com/in/anuwarabdujebar/) · [YouTube](https://www.youtube.com/@Waareetube)
+---
+
+## Technical Skills
+
+**Languages:** JavaScript, TypeScript, HTML5, CSS3
+**Frontend:** React
+**Backend:** Node.js (add framework, e.g. Express)
+**Databases:** (add the one you have actually used)
+**Tools:** Git, GitHub, Linux (WSL2)
+
+---
+
+## Engineering Focus
+
+- **Secure authentication:** session handling and JWT-based access control
+- **Input handling:** validation and sanitization to guard against XSS and injection
+- **Configuration:** secrets and environment variables kept out of source control
+- **Learning:** OWASP Top 10, secure API design, full-stack architecture
+
+---
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/anuwarabdujebar/) |
+[Email](mailto:anawaarabdujabbaar@gmail.com) |
+[YouTube](https://www.youtube.com/@Waareetube)
