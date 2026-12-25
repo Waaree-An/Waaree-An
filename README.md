@@ -42,7 +42,7 @@ When I build full-stack web applications, I actively practice:
 
 ### 📬 Connect With Me
 
-- 💼 **LinkedIn:**[ [://linkedin.com](https://://linkedin.com)](https://www.linkedin.com/in/anuwarabdujebar/)
+- 💼 **LinkedIn:**[ [linkedin.com](https://://linkedin.com)](https://www.linkedin.com/in/anuwarabdujebar/)
 - 📧 **Email:** anawaarabdujabbaar@gmail.com
 
 <!--
